@@ -8,9 +8,11 @@ To change the number of articles, modify the number in the HTTP Request node: `h
 
 ## Results:
 
-<img src="https://github.com/user-attachments/assets/a1961c00-b599-4de9-b932-76059bed5349" width="70%">
+<img width="70%" height="2110" alt="result" src="https://github.com/user-attachments/assets/6e6280b1-c025-465f-924c-2d71156fc1c3" />
 
-<img src="https://github.com/user-attachments/assets/0b966ab1-64d7-4a24-838e-6eaa7d522038" width="50%">
+
+<img width="50%" alt="mobile" src="https://github.com/user-attachments/assets/22b55d01-285b-4e47-beb6-1df454c164ff" />
+
 
 
 
